@@ -1,0 +1,35 @@
+section {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    .cabecalho {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 400px;
+        padding: 20px;
+
+        h1{
+            width: 200px;
+            font-size: 30px;
+        }
+    
+        .links{
+            display: flex;
+            gap: 50px;
+    
+            a{
+                color: #000000;
+                font-weight: bolder;
+                text-decoration: none;
+            }
+        }
+    }
+
+    .Linha{
+        width: 1500px;
+        height: 2px;
+        background-color: #000000;
+    }
+}
